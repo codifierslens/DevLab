@@ -1,0 +1,54 @@
+.hero-section{
+  position: relative;                 /* Make this the positioning context */
+  background-color: rgb(229, 248, 255);
+  overflow: hidden;                    /* Prevent any accidental scrollbars */
+  height: 600px; 
+}
+
+.hero-section img{
+ position: absolute;                  /* So we can overlap them */
+  opacity: 0;
+  transform: scale(0.8);
+  animation: popIn 1.2s ease-out forwards;
+}
+
+
+.hero-section h1{
+  position: relative;
+  z-index: 4;
+  margin-top: 400px; /* adjust so it sits nicely below/over the images */
+  font-size: 60px;
+  padding-left: 100px;
+}
+
+.img-3{
+  top: 200px;      /* even lower */
+  left: 55%;
+  z-index: 1;      /* bottom of the stack */
+  width: 500px;
+  animation-delay: 0.6s;
+}
+
+.img-2{
+  top: 90px;      /* slightly lower for overlap */
+  left: 30%;
+  z-index: 2;
+  width: 700px;
+  animation-delay: 0.4s;
+}
+
+.img-1{
+  top: 50px;       /* closer to top */
+  left: 5%;
+  z-index: 3;      /* top-most */
+  width: 500px;
+  animation-delay: 0.2s;
+}
+
+@keyframes popIn {
+  0%   { opacity: 0; transform: scale(0.8) translateY(30px); }
+  60%  { opacity: 1; transform: scale(1.05) translateY(-5px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+

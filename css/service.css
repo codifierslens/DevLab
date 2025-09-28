@@ -1,0 +1,29 @@
+main{
+    background-color: rgb(243, 248, 250);
+}
+
+.hero-section {
+  background: linear-gradient(
+              rgba(10, 37, 64, 0.6),
+              rgba(10, 37, 64, 0.6)    
+            ),
+            url("../Assets/image/Enterprise-image-1440x680_tcm82-63344.jpg") center/cover no-repeat;
+            height: 80vh;
+            padding-top: 150px;
+}
+
+
+.hero-section h1{
+    color: #ffffff;
+    text-align: center;
+}
+
+.hero-section p{
+    color: #ffffff;
+    font-size: 25px;
+    text-align: center;
+}
+
+.fa{
+    color: #08223b;
+}
